@@ -1,3 +1,5 @@
+$modx->apiVersion : 1.0.0
+
 https://github.com/modxcms/evolution/blob/v1.2/manager/includes/document.parser.class.inc.php#L972-L1045
 
 ```
