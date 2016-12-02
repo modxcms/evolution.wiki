@@ -22,3 +22,5 @@ or
 <!--@ENDIF-->
 ```
 (For html editor)
+
+It is useful for creating a page with a complicated structure such as a management screen. Previously, when such a branching process was necessary, it was necessary to create many chunks.
