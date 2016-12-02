@@ -1,5 +1,5 @@
 Welcome to the evolution wiki!
-These are draft notes place.
+These are draft notes place, and idea stock.
 
-https://docs.modx.com/evolution/1.0/content-editing
+https://docs.modx.com/evolution/
 Official guide is here.
