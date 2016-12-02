@@ -1,14 +1,16 @@
 https://github.com/modxcms/evolution/blob/v1.2/manager/includes/document.parser.class.inc.php#L972-L1045
 
 ```
-[*pagetitle:3*]
-[*pagetitle:parent*]
-[*pagetitle:ultimateParent*] or [*var:uParent*]
-[*pagetitle:ultimateParent(3)*]
-[*pagetitle:prev*]
-[*pagetitle:next*]
-[*pagetitle:alias(aliasname)*]
-[*pagetitle:site_start*]
+[*pagetitle@3*]
+[*pagetitle@parent*]
+[*pagetitle@ultimateParent*] or [*var@uParent*]
+[*pagetitle@ultimateParent(3)*]
+[*pagetitle@prev*]
+[*pagetitle@next*]
+[*pagetitle@alias(aliasname)*]
+[*pagetitle@site_start*]
+
+<@IF:[*id@next*]><a href="[~[*id@next*]~]">[*pagetitle@next:strip_tags*]</a><@ENDIF>
 
 (Do not distinguish between uppercase and lowercase letters)
 ```
