@@ -8,6 +8,7 @@ https://github.com/modxcms/evolution/blob/v1.2/manager/includes/document.parser.
 [*pagetitle@prev*]
 [*pagetitle@next*]
 [*pagetitle@alias(aliasname)*]
+[*pagetitle@alias(parentAlias/subAlias)*]
 [*pagetitle@site_start*]
 
 <@IF:[*id@next*]><a href="[~[*id@next*]~]">[*pagetitle@next:strip_tags*]</a><@ENDIF>
