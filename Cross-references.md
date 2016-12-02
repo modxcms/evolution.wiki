@@ -9,6 +9,8 @@ https://github.com/modxcms/evolution/blob/v1.2/manager/includes/document.parser.
 [*pagetitle:next*]
 [*pagetitle:alias(aliasname)*]
 [*pagetitle:site_start*]
+
+(Do not distinguish between uppercase and lowercase letters)
 ```
 
 If you understand the meaning, please help to write a more detailed document.
