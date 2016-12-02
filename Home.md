@@ -1,5 +1,5 @@
 Welcome to the evolution wiki!
-These are draft notes place, and idea stock.
+This is committer's sketchbook
 
 https://docs.modx.com/evolution/
 Official guide is here.
