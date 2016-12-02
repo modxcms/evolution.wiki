@@ -29,3 +29,6 @@ Determine the presence or absence of a value. Therefore, a combination with a mo
 
 https://github.com/modxcms/evolution/blob/v1.2/assets/plugins/elementsintree/assets/on_manager_tree_render.tpl<br />
 Actual sample
+
+https://github.com/modxcms/evolution/blob/v1.2/manager/media/style/MODxRE2/welcome.tpl#L56-L61<br />
+"or", "and" can be used.
