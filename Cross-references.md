@@ -5,7 +5,7 @@ https://github.com/modxcms/evolution/blob/v1.2/manager/includes/document.parser.
 ```
 [*pagetitle@3*]
 [*pagetitle@parent*]
-[*pagetitle@ultimateParent*] or [*var@uParent*]
+[*pagetitle@ultimateParent*] or [*pagetitle@uParent*]
 [*pagetitle@ultimateParent(3)*]
 [*pagetitle@prev*]
 [*pagetitle@next*]
