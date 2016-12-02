@@ -43,3 +43,4 @@ Actual sample
 
 https://github.com/modxcms/evolution/blob/v1.2/manager/media/style/MODxRE2/welcome.tpl#L56-L61<br />
 "or", "and" can be used.
+also "||" and "&&" can be used.
