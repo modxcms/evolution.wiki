@@ -16,6 +16,7 @@ To be able to follow-up changes better for new releases, we want to promote the 
 - S: Security
 - D: Remove
 - C: Code clean-up
+- O: Other / miscellaneous
 
 **Fix (F)**  
 Commits related to fixing bugs, issues and any kind of problems.
@@ -34,3 +35,6 @@ If files are removed from core, the commit should be labeled with D like "Delete
 
 **Code clean-up (C)**  
 Commits related to cleaning up code (PHP, HTML, CSS, JS etc), removing PHP-notices and such.
+
+**Other / miscellaneous (O)**  
+Commits not fitting in above categories.
