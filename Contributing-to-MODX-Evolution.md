@@ -21,7 +21,7 @@ To be able to follow-up changes better for new releases, we want to promote the 
 Commits related to fixing bugs, issues and any kind of problems.
 
 **Refactor (R)**  
-Code has been rewritten from scratch, not just small fixes, while providing same functionality.
+Code has been rewritten from scratch, not just small fixes, while providing same (and/or more) functionality.
 
 **Improvement (I)**  
 New features, functions, addons ..
