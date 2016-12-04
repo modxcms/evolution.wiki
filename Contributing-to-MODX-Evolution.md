@@ -17,20 +17,20 @@ To be able to follow-up changes better for new releases, we want to promote the 
 - D: Remove
 - C: Code clean-up
 
-**Fix (F)**
+**Fix (F)**  
 Commits related to fixing bugs, issues and any kind of problems.
 
-**Refactor (R)**
+**Refactor (R)**  
 Code has been rewritten from scratch, not just small fixes, while providing same functionality.
 
-**Improvement (I)**
+**Improvement (I)**  
 New features, functions, addons ..
 
-**Security (S)**
+**Security (S)**  
 Any commits related to close security-holes or improving security and hardening Evo.
 
-**Remove (D)**
+**Remove (D)**  
 If files are removed from core, the commit should be labeled with D like "Delete".
 
-**Code clean-up (C)**
+**Code clean-up (C)**  
 Commits related to cleaning up code (PHP, HTML, CSS, JS etc), removing PHP-notices and such.
