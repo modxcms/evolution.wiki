@@ -13,7 +13,8 @@ https://github.com/modxcms/evolution/blob/v1.2/manager/includes/document.parser.
 [*pagetitle@alias(parentAlias/subAlias)*]
 [*pagetitle@site_start*]
 
-<@IF:[*id@next*]><a href="[~[*id@next*]~]">[*pagetitle@next:strip_tags*]</a><@ENDIF>
+<@IF:[*id@prev*]><a href="[~[*id@prev*]~]">[*pagetitle@prev*]</a><@ENDIF>
+<@IF:[*id@next*]><a href="[~[*id@next*]~]">[*pagetitle@next*]</a><@ENDIF>
 
 (Do not distinguish between uppercase and lowercase letters)
 ```
