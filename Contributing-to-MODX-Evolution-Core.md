@@ -1,4 +1,6 @@
-To be able to follow-up changes better for new releases, we want to promote the usage of clean descriptions for every commit:
+If you want to contribute code, it is recommended to create a separate branch of last commit of the original develop branch for it. This can extensively reduce the number of additional merge-commits into your PR.
+
+And to be able to follow-up changes better for new releases, we want to promote the usage of clean descriptions for every commit:
 
 `#issue-no (optional)` `type of commit` `(:)` `description`
 
