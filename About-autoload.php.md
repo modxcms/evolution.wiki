@@ -1,4 +1,6 @@
-It is executed here:
+**The file `autoload.php.blank` can be safely deleted.**
+
+To activate, rename file `autoload.php.blank` to `autoload.php`. It is executed here:
 
 https://github.com/modxcms/evolution/blob/v1.2/autoload.php.blank  
 https://github.com/modxcms/evolution/blob/v1.2/index.php#L50
