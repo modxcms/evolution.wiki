@@ -5,8 +5,8 @@ https://github.com/modxcms/evolution/blob/v1.2/index.php#L50
 
 ## Examples
 
-### Custom server-settings at run-time
-If setting via `.htaccess` is not possible, `autoload.php` can be used to change settings at run-time.
+### Custom PHP-settings at run-time
+If setting via `.htaccess` is not possible, `autoload.php` can be used to change PHP-settings at run-time.
 
     <?php
     setlocale (LC_ALL, 'en_EN');
