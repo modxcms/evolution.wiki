@@ -3,8 +3,19 @@ It is executed here:
 https://github.com/modxcms/evolution/blob/v1.2/autoload.php.blank  
 https://github.com/modxcms/evolution/blob/v1.2/index.php#L50
 
-It can be used for any purpose, for example to add custom server-settings on run-time like
+## Examples
+
+### Custom server-settings at run-time
+If setting via `.htaccess` is not possible, `autoload.php` can be used to change settings at run-time
 
     <?php
     setlocale (LC_ALL, 'en_EN');
     ini_set('display_errors', '1');
+
+### Logging purposes
+In the seldom case of a site became compromised / hacked, `autoload.php` can be easily be used to log suspicious server-requests
+
+    <?php
+    file_put_contents('your_secret_directory/log_server.txt', print_r($_SERVER,true),  FILE_APPEND);
+    file_put_contents('your_secret_directory/log_request.txt',print_r($_REQUEST,true), FILE_APPEND);
+    exit;
