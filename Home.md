@@ -1,5 +1,6 @@
-Welcome to the evolution wiki!
-This is committer's sketchbook
+Welcome to the Evolution Wiki!
 
-https://docs.modx.com/evolution/
-Official guide is here.
+This is a committer's sketchbook.
+
+- Official guide is here: https://docs.modx.com/evolution/
+- New Site in progress: http://www.evolution-docs.com/
