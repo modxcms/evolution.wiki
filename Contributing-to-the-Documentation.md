@@ -116,3 +116,8 @@ So an example ditto call could be something like this:
 Which is then rendered on the page as:
 
     [!Ditto? &parents=`5` &extenders=`summary`!]
+
+## Miscellaneous
+
+Lists: "ol" + "ul" can be used
+
