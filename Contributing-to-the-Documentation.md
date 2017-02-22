@@ -100,7 +100,7 @@ Please use the following table, element to the left, with its number to the righ
   </tr>
 </table>
 
-When creating a code block, you need to surrounded it using a "pre" tag, for example:
+When creating a code block, you need to surround it using a "pre" tag, for example:
 
     <pre class="brush: xml"></pre>
 
@@ -117,7 +117,18 @@ Which is then rendered on the page as:
 
     [!Ditto? &parents=`5` &extenders=`summary`!]
 
-### Miscellaneous
+### Miscellaneous Elements
 
 Lists: "ol" + "ul" can be used
 
+Warning (Yellow / Beige):
+
+    <div class="warning"></div>
+
+Information / Tip (Blue)
+
+    <div class="info"></div>
+
+Advanced Tip (Purple)
+
+    <div class="note"></div>
