@@ -110,6 +110,22 @@ Please use the following table, element to the left, with its number to the righ
   </tr>
 </table>
 
+In an ideal world your editor of choice will automatically convert &lt; &gt; and &quot; to their entitities, if not, they also need to be changed:
+
+<table>
+  <tr>
+    <td>&lt;</td>
+    <td>&amp;lt;</td>  
+    <td>&gt;</td>
+    <td>&amp;gt;</td>
+  </tr>
+  <tr>
+    <td>&quot;</td>
+    <td>&amp;quot;</td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 When creating a code block, you need to surround it using a "pre" tag, for example:
 
     <pre class="brush: xml"></pre>
