@@ -11,7 +11,7 @@ In general if you want to create a page or add information to an existing page, 
 
 ## Sectioning
 
-"Section"s and "Article"s are not required and as such shouldn't be used
+HTML "section" and "article" are not required and as such shouldn't be used
 
 ## Tables
 
@@ -51,7 +51,7 @@ If headers are not used, the following applies:
 
 ## Code / Code Blocks
 
-Code can be displayed in two ways: using HTML "pre" or "code"
+Code can be displayed in two ways: using HTML "pre" or "code" tags
 
 In general, "code" is used inline whereas "pre" is used for blocks of code.
 
