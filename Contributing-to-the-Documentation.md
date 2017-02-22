@@ -55,7 +55,11 @@ Code can be displayed in two ways: using HTML "pre" or "code"
 
 In general, "code" is used inline whereas "pre" is used for blocks of code.
 
-When creating snippet calls, php code, css etc. the code elements need to be changed to their entity numbers. This is to ensure that Evo doesn't run the code that is on the page. If for example a call is made to Ditto, to demonstrate a call and Ditto is installed, Evo will run the call and not render the code, it will where possible render the output to the page. This is why certain elements need to be changed.
+When creating snippet calls, php code, css etc. the code elements need to be changed to their entity numbers. This is to ensure that Evo doesn't run the code that is on the page.
+
+If for example a call is made to Ditto, to demonstrate a call and Ditto is installed, Evo will run the call and not render the code, it will where possible render the output to the page. This is why certain elements need to be changed.
+
+Please use the following table, element to the left, with its number to the right:
 
 <table>
   <tr>
@@ -95,3 +99,20 @@ When creating snippet calls, php code, css etc. the code elements need to be cha
     <td>&amp;#41;</td>
   </tr>
 </table>
+
+When creating a code block, you need to surrounded it using a "pre" tag, for example:
+
+    <pre class="brush: xml"></pre>
+
+Brushes ("brush: xml") that can be used are:
+- php
+- xml
+- jscript
+
+So an example ditto call could be something like this:
+
+    <pre class="brush: xml">&#91;&#33;Ditto? &amp;parents&#61;&#96;5&#96; &amp;extenders&#61;&#96;summary&#96;&#33;&#93;</pre>
+
+Which is then rendered on the page as:
+
+    [!Ditto? &parents=`5` &extenders=`summary`!]
