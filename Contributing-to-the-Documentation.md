@@ -1,6 +1,6 @@
 If you would like to add to the general documentation, Extras (Snippets + Modules) documentation and tutorials then please use the following as a guide:
 
-## Headlines
+### Headlines
 
 In general if you want to create a page or add information to an existing page, headlines need to be nested as:
 
