@@ -132,3 +132,9 @@ Information / Tip (Blue)
 Advanced Tip (Purple)
 
     <div class="note"></div>
+
+Error (Red) - can be used on various elements
+
+    <span class="error"></span>
+    <div class="error"></div>
+    <code class="error"></code>
