@@ -9,11 +9,11 @@ In general if you want to create a page or add information to an existing page, 
 
 **Note:** H1 is declared by the system and shouldn't be used within the page content
 
-## Sectioning
+### Sectioning
 
 HTML "section" and "article" are not required and as such shouldn't be used
 
-## Tables
+### Tables
 
 Tables when used should use the following set-up:
 
@@ -49,7 +49,7 @@ If headers are not used, the following applies:
       </tbody>
     </table>
 
-## Code / Code Blocks
+### Code / Code Blocks
 
 Code can be displayed in two ways: using HTML "pre" or "code" tags
 
@@ -117,7 +117,7 @@ Which is then rendered on the page as:
 
     [!Ditto? &parents=`5` &extenders=`summary`!]
 
-## Miscellaneous
+### Miscellaneous
 
 Lists: "ol" + "ul" can be used
 
