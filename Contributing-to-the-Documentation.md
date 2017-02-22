@@ -49,4 +49,49 @@ If headers are not used, the following applies:
       </tbody>
     </table>
 
-## Code Blocks
+## Code / Code Blocks
+
+Code can be displayed in two ways: using HTML "pre" or "code"
+
+In general, "code" is used inline whereas "pre" is used for blocks of code.
+
+When creating snippet calls, php code, css etc. the code elements need to be changed to their entity numbers. This is to ensure that Evo doesn't run the code that is on the page. If for example a call is made to Ditto, to demonstrate a call and Ditto is installed, Evo will run the call and not render the code, it will where possible render the output to the page. This is why certain elements need to be changed.
+
+<table>
+  <tr>
+    <td>&#33;</td>
+    <td>&amp;#33;</td>
+    <td>&#96;</td>
+    <td>&amp;#96;</td>
+  </tr>
+  <tr>
+    <td>&#64;</td>
+    <td>&amp;#64;</td>
+    <td>&#61;</td>
+    <td>&amp;#61;</td>
+  </tr>
+  <tr>
+    <td>&#43;</td>
+    <td>&amp;#43;</td>
+    <td>&#126;</td>
+    <td>&amp;#126;</td>
+  </tr>
+  <tr>
+    <td>&#91;</td>
+    <td>&amp;#91;</td>
+    <td>&#93;</td>
+    <td>&amp;#93;</td>
+  </tr>
+  <tr>
+    <td>&#123;</td>
+    <td>&amp;#123;</td>
+    <td>&#125;</td>
+    <td>&amp;#125;</td>
+  </tr>
+  <tr>
+    <td>&#40;</td>
+    <td>&amp;#40;</td>
+    <td>&#41;</td>
+    <td>&amp;#41;</td>
+  </tr>
+</table>
