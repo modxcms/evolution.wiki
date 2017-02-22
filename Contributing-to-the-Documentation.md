@@ -4,6 +4,7 @@
 4. [Code Blocks](#code-blocks)
 5. [Miscellaneous Elements](#miscellaneous-elements)
 6. [Page Anchors](#page-anchors)
+7. [View on Evolution Docs](http://www.evolution-docs.com/contact/contributing-to-the-documentation)
 
 ***
 
@@ -117,6 +118,7 @@ Brushes ("brush: xml") that can be used are:
 - php
 - xml
 - jscript
+- css
 
 So an example ditto call could be something like this:
 
