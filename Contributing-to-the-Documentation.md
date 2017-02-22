@@ -1,3 +1,12 @@
+1. [Headlines](#headlines)
+2. [Sectioning](#sectioning)
+3. [Tables](#tables)
+4. [Code Blocks](#code-blocks)
+5. [Miscellaneous Elements](#miscellaneous-elements)
+6. [Page Anchors](#page-anchors)
+
+***
+
 If you would like to add to the general documentation, Extras (Snippets + Modules) documentation and tutorials then please use the following as a guide:
 
 ### Headlines
@@ -49,7 +58,7 @@ If headers are not used, the following applies:
       </tbody>
     </table>
 
-### Code / Code Blocks
+### Code Blocks
 
 Code can be displayed in two ways: using HTML "pre" or "code" tags
 
@@ -138,3 +147,21 @@ Error (Red) - can be used on various elements
     <span class="error"></span>
     <div class="error"></div>
     <code class="error"></code>
+
+### Page Anchors
+
+Pages can get long, just as this document has. At the top of this page are anchors to the different sections in this document.
+
+This type of in-page linking is also used within the documentation. We link to an "id", not to an "a" tag.
+
+Example code:
+
+    <ul>
+      <li><a href="[~[*id*]~]#section1">Section 1</a></li>
+      <li><a href="[~[*id*]~]#section2">Section 2</a></li>
+    </ul>
+    <h2 id="section1">Section 1</h2>
+    <p>Blah Blah...</p>
+    <h2 id="section2">Section 2</h2>
+
+The above code uses `[~[*id*]~]` in front of the hash, that's because Evo makes use of the base href tag in the head, meaning: if we didn't use the tag you would always be taken to the homepage when you clicked the anchor link as the link points to the homepage + its anchor (id) name
