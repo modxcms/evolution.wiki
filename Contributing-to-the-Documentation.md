@@ -110,7 +110,7 @@ Please use the following table, element to the left, with its number to the righ
   </tr>
 </table>
 
-In an ideal world your editor of choice will automatically convert &lt; &gt; and &quot; to their entitities, if not, they also need to be changed:
+In an ideal world your editor of choice will automatically convert < > and " to their entitities when pasted into the document, for example: when using "design view" in Dreamweaver, if not, they also need to be changed:
 
 <table>
   <tr>
