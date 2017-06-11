@@ -4,13 +4,13 @@ And to be able to follow-up changes better for new releases, we want to promote 
 
 `[type of commit]` `#issue-no` `description`
 
-###These are valid description-examples
+### These are valid description-examples
 
 - `[F] added missing icon`
 - `[F] #1234`
 - `[F] #1234 added missing event to TreeAction()`
 
-###Types for commits
+### Types for commits
 
 - `[F]: Fix`
 - `[R]: Refactor`
