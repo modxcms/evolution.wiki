@@ -10,7 +10,7 @@ And to be able to follow-up changes better for new releases, we want to promote 
 - `[F] #1234`
 - `[F] #1234 added missing event to TreeAction()`
 
-### Types for commits
+### Types of commits
 
 - `[F]: Fix`
 - `[R]: Refactor`
