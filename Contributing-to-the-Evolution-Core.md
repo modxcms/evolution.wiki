@@ -6,19 +6,19 @@ And to be able to follow-up changes better for new releases, we want to promote 
 
 ###These are valid description-examples
 
-- [F] added missing icon
-- [F] #1234
-- [F] #1234 added missing event to TreeAction()
+- `[F] added missing icon`
+- `[F] #1234`
+- `[F] #1234 added missing event to TreeAction()`
 
 ###Types for commits
 
-- [F]: Fix
-- [R]: Refactor
-- [I]: Improvement
-- [S]: Security
-- [D]: Remove
-- [C]: Code clean-up
-- [O]: Other / miscellaneous
+- `[F]: Fix`
+- `[R]: Refactor`
+- `[I]: Improvement`
+- `[S]: Security`
+- `[D]: Remove`
+- `[C]: Code clean-up`
+- `[O]: Other / miscellaneous`
 
 **Fix [F]**  
 Commits related to fixing bugs, issues and any kind of problems.
