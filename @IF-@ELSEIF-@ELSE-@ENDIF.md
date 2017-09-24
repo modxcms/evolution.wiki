@@ -43,7 +43,7 @@ also "||" and "&&" can be used.
 https://modx.com/blog/2012/09/14/tags-as-the-result-or-how-conditionals-are-like-mosquitoes/
 
 ```
-<@IF:[*template:is(0)*] >
+<@IF:[*id:is(1)*] >
     [[Heavy_snippet1]]
 <@ELSE>
     [[Heavy_snippet2]]
